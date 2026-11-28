@@ -1,0 +1,15 @@
+name: Check tasks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+      - name: Grade reference solutions, statement files and attack files
+        run: bash scripts/check_all.sh

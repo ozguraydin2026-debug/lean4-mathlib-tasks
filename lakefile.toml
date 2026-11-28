@@ -1,0 +1,27 @@
+name = "lean4_mathlib_tasks"
+defaultTargets = ["OMinimalTask", "DerivationTask", "NatFamilyTask", "LiePoissonTask"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "OMinimalTask"
+srcDir = "tasks/o-minimal-real-order/environment/project"
+roots = ["OMinimalTask.Defs"]
+
+[[lean_lib]]
+name = "DerivationTask"
+srcDir = "tasks/derivations-under-contraction/environment/project"
+roots = ["DerivationTask.Defs"]
+
+[[lean_lib]]
+name = "NatFamilyTask"
+srcDir = "tasks/ultrafilters-as-natural-families/environment/project"
+roots = ["NatFamilyTask.Defs"]
+
+[[lean_lib]]
+name = "LiePoissonTask"
+srcDir = "tasks/lie-poisson-unimodular-extension/environment/project"
+roots = ["LiePoissonTask.Defs"]

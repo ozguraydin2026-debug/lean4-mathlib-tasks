@@ -1,0 +1,2 @@
+OMinimalTask.Defs
+OMinimalTask.isFiniteUnionOfPointsAndIntervals_of_definable

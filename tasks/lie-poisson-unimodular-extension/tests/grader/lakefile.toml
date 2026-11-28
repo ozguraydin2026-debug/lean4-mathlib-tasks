@@ -1,0 +1,16 @@
+name = "grader"
+defaultTargets = ["LiePoissonTask", "checker"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "LiePoissonTask"
+roots = ["LiePoissonTask.Defs"]
+
+[[lean_exe]]
+name = "checker"
+root = "Checker"
+supportInterpreter = true

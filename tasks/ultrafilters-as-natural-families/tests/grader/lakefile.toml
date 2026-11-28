@@ -1,0 +1,16 @@
+name = "grader"
+defaultTargets = ["NatFamilyTask", "checker"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "NatFamilyTask"
+roots = ["NatFamilyTask.Defs"]
+
+[[lean_exe]]
+name = "checker"
+root = "Checker"
+supportInterpreter = true
